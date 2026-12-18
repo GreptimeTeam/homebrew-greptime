@@ -1,15 +1,15 @@
 class Greptime < Formula
   desc "An open-source, cloud-native, distributed time-series database with PromQL/SQL/Python supported."
   homepage "https://github.com/GreptimeTeam/greptimedb"
-  version "v1.3.2"
+  version "v1.3.3"
   license "Apache-2.0"
 
   if Hardware::CPU.intel?
-    url "https://github.com/GreptimeTeam/greptimedb/releases/download/v1.3.2/greptime-darwin-amd64-v1.3.2.tar.gz"
-    sha256 "2ac69d2ede73a4cd71994aec976a1a42871b20c89885d6bf8a532eada57b3519"
+    url "https://github.com/GreptimeTeam/greptimedb/releases/download/v1.3.3/greptime-darwin-amd64-v1.3.3.tar.gz"
+    sha256 "84a949a2c4bc370d147f3ea0c0513af07475e97fb3948b69eb199456c54f4aae"
   elsif Hardware::CPU.arm?
-    url "https://github.com/GreptimeTeam/greptimedb/releases/download/v1.3.2/greptime-darwin-arm64-v1.3.2.tar.gz"
-    sha256 "9bfb313676b49104c7598b7bc64ecc06cfd58d0fea8dbb72a3f22df784848214"
+    url "https://github.com/GreptimeTeam/greptimedb/releases/download/v1.3.3/greptime-darwin-arm64-v1.3.3.tar.gz"
+    sha256 "09fdc3ba3c013bf6724bc7da16a6434f6ea5de06ce7bd792532dd9e465db796c"
   end
 
   def install
